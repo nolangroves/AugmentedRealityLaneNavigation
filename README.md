@@ -2,6 +2,10 @@
 
 Lightweight AR overlay for driver guidance: detect the road’s vanishing point and project a 3D arrow into the scene. This repo packages a Machine Vision course project for portfolio review.
 
+
+https://github.com/user-attachments/assets/847e50d9-98cd-428c-9e47-58e85212c30c
+
+
 Highlights
 
 - Lane detection via HSV masks (yellow/white) and Canny edges
