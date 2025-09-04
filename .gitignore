@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs and temp
+out.*
+*.avi
+*.mp4
+*.png
+*.jpg
+*.log
+
+# Data (keep if small; otherwise ignore large blobs)
+/data/**
+!/data/README.md
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
