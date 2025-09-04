@@ -23,6 +23,7 @@ out.*
 *.png
 *.jpg
 *.log
+*.xcf
 
 # Data (keep if small; otherwise ignore large blobs)
 /data/**
@@ -30,3 +31,6 @@ out.*
 
 # Notebooks checkpoints
 .ipynb_checkpoints/
+*.ipynb
+
+waymo-od/
