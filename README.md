@@ -20,28 +20,11 @@ pipenv install
 pipenv shell
 ```
 
-2) Run on a video:
+2) Run
 
 ```powershell
-python .\project.py --mode video --input .\highway1.mp4 --output .\out.avi
+python .\project.py 
 ```
-
-3) Or run on an image:
-
-```powershell
-python .\project.py --mode image --input .\frames\highway1_f100.png --output .\out.png
-```
-
-Add `--no-display` to disable the preview window when running headless.
-
-## CLI options
-
-- `--mode`  `video|image` (default: `video`)
-- `--input` Path to input file
-- `--output` Output path (defaults to `out.avi` for video, `out.png` for image)
-- `--fov-x` Horizontal field of view in degrees (default: 66.4)
-- `--fov-y` Vertical field of view in degrees (default: 52.5)
-- `--no-display` Disable the preview window
 
 ## How it works (brief)
 
